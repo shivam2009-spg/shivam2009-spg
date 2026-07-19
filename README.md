@@ -37,19 +37,6 @@ I'm a software developer with a strong focus on **Artificial Intelligence**, **C
 
 ---
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shivam2009-spg&show_icons=true&theme=radical&hide_border=true" alt="Shivam's GitHub stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivam2009-spg&theme=radical&hide_border=true" alt="Shivam's GitHub streak" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivam2009-spg&layout=compact&theme=radical&hide_border=true" alt="Top Languages" width="60%" />
-</p>
-
----
-
 ### 📫 Let's Connect!
 
 If you'd like to collaborate on an interesting project, talk about AI, or just say hi—feel free to drop a message or open an issue on any of my repositories!
